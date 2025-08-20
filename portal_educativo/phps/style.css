@@ -1,0 +1,26 @@
+:root{
+  --bg:#0b1022; --bg2:#0f172a; --card:#0d1327;
+  --text:#e5e7eb; --muted:#94a3b8; --acc:#22d3ee;
+  --ok:#10b981; --err:#ef4444; --br:16px;
+}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto}
+.bg{background: radial-gradient(1000px 600px at -10% -20%, rgba(34,211,238,.08), transparent), linear-gradient(120deg,var(--bg),var(--bg2) 40%,var(--bg)); color:var(--text)}
+.container{max-width:1100px;margin:20px auto;padding:0 16px}
+.grid{display:grid;gap:12px}
+.grid2{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:980px){.grid2{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:var(--br);padding:16px;box-shadow:0 10px 25px rgba(0,0,0,.35)}
+.login{width:min(380px,92vw);margin:10vh auto}
+.muted{color:var(--muted);font-size:14px}
+.topbar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:rgba(11,16,34,.6);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid rgba(255,255,255,.08)}
+input,select,textarea,button{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:#0a1122;color:var(--text);outline:none}
+.btn{display:inline-block;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);cursor:pointer;text-decoration:none;color:var(--text)}
+.btn.primary{background:linear-gradient(180deg,#22d3ee,#0891b2);color:#052231;border:none;font-weight:700}
+.btn.ghost{background:transparent}
+.alert{padding:10px 12px;border-radius:12px;margin-bottom:12px;border:1px solid rgba(255,255,255,.16)}
+.alert.ok{background:rgba(16,185,129,.1);color:#a7f3d0;border-color:rgba(16,185,129,.35)}
+.alert.error{background:rgba(239,68,68,.1);color:#fecaca;border-color:rgba(239,68,68,.35)}
+ul.list{margin:0;padding-left:18px}
+.table table{width:100%;border-collapse:collapse;border-radius:12px;overflow:hidden}
+.table th,.table td{padding:10px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left}
+.table th{font-size:12px;color:#9ca3af;background:rgba(255,255,255,.03)}
